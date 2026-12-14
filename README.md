@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=220&section=header&text=Calculator%20App&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Flutter%20Integer%20Calculator%20with%20Dark%20UI%20%26%20Material%203&descSize=17&descAlignY=58&animation=fadeIn" width="100%" alt="Calculator App Banner" />
+  <img src="assets/banner.svg" width="100%" alt="Calculator App Banner" />
 </p>
 
 <p align="center">
@@ -159,5 +159,5 @@ calculator_app/
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,50:396685,100:21384A&height=120&section=footer" width="100%" alt="Footer Wave" />
+  <img src="assets/footer.svg" width="100%" alt="Footer Wave" />
 </p>
